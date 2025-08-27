@@ -1,0 +1,936 @@
+<!doctype html>  
+<!--[if IE 6 ]><html lang="en-us" class="ie6"> <![endif]-->
+<!--[if IE 7 ]><html lang="en-us" class="ie7"> <![endif]-->
+<!--[if IE 8 ]><html lang="en-us" class="ie8"> <![endif]-->
+<!--[if (gt IE 7)|!(IE)]><!-->
+<html lang="en-us"><!--<![endif]-->
+<head>
+	<meta charset="utf-8">
+	
+	<title>Ap Themebase - Shopify Responsive Theme - Userguide </title>
+	
+	<meta name="description" content="">
+	<meta name="author" content="Apollotheme">
+	<meta name="copyright" content="Ap Themebase">
+	<meta name="generator" content="Documenter v2.0 http://rxa.li/documenter">
+	<meta name="date" content="2015-01-15T00:00:00+01:00">
+	
+	<link rel="stylesheet" href="assets/css/documenter_style.css" media="all">
+	
+	<script src="assets/js/jquery.js"></script>
+	<script src="assets/js/jquery.scrollTo.js"></script>
+	<script src="assets/js/jquery.easing.js"></script>
+	<script>document.createElement('section');var duration='500',easing='swing';</script>
+	<script src="assets/js/script.js"></script>
+	
+	<style>
+		html{background-color:#FFFFFF;color:#383838;}
+		::-moz-selection{background:#444444;color:#DDDDDD;}
+		::selection{background:#444444;color:#DDDDDD;}
+		#documenter_sidebar #documenter_logo{background-image:url(assets/images/logo.png);}
+		a{color:#0000FF;}
+		.btn {
+			border-radius:3px;
+		}
+		.btn-primary {
+			  background-image: -moz-linear-gradient(top, #0088CC, #0044CC);
+			  background-image: -ms-linear-gradient(top, #0088CC, #0044CC);
+			  background-image: -webkit-gradient(linear, 0 0, 0 0088CC%, from(#DDDDDD), to(#0044CC));
+			  background-image: -webkit-linear-gradient(top, #0088CC, #0044CC);
+			  background-image: -o-linear-gradient(top, #0088CC, #0044CC);
+			  background-image: linear-gradient(top, #0088CC, #0044CC);
+			  filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#0088CC', endColorstr='#0044CC', GradientType=0);
+			  border-color: #0044CC #0044CC #bfbfbf;
+			  color:#FFFFFF;
+		}
+		.btn-primary:hover,
+		.btn-primary:active,
+		.btn-primary.active,
+		.btn-primary.disabled,
+		.btn-primary[disabled] {
+		  border-color: #0088CC #0088CC #bfbfbf;
+		  background-color: #0044CC;
+		}
+		hr{border-top:1px solid #EBEBEB;border-bottom:1px solid #FFFFFF;}
+		#documenter_sidebar, #documenter_sidebar ul a{background-color:#DDDDDD;color:#222222;}
+		#documenter_sidebar ul a{-webkit-text-shadow:1px 1px 0px #EEEEEE;-moz-text-shadow:1px 1px 0px #EEEEEE;text-shadow:1px 1px 0px #EEEEEE;}
+		#documenter_sidebar ul{border-top:1px solid #AAAAAA;}
+		#documenter_sidebar ul a{border-top:1px solid #EEEEEE;border-bottom:1px solid #AAAAAA;color:#444444;}
+		#documenter_sidebar ul a:hover{background:#444444;color:#DDDDDD;border-top:1px solid #444444;}
+		#documenter_sidebar ul a.current{background:#444444;color:#DDDDDD;border-top:1px solid #444444;}
+		#documenter_copyright{display:block !important;visibility:visible !important;}
+	</style>
+	
+</head>
+<body class="documenter-project-best-store">
+	<div id="documenter_sidebar">
+		<a href="#documenter_cover" id="documenter_logo"></a>
+		<ul id="documenter_nav">
+			<li><a class="current" href="#documenter_cover">Start</a></li>
+			<li><a href="#overview" title="Overview">Overview</a></li>
+			<li><a href="#getting_started" title="Getting Started">Getting Started</a></li>
+			<li><a href="#theme_imagesize" title="Installation">Size Image Sample</a></li>
+			<li><a href="#theme_install" title="Installation">Installation</a></li>
+			<li ><a href="#theme_settings_overview" title="Theme Settings overview" style="background-color: coral; color: white">Theme Settings overview</a></li>
+			<li><a href="#apollo_theme_config" title="Apollo Theme Configuration">Apollo Theme Configuration</a></li>
+			<li><a href="#apollo_mengaenu" title="Apollo Megamenu">Apollo Megamenu</a></li>
+			<!--<li><a href="#apolloverticalmenu" title="Apollo Vertical Megamenu">Apollo Vertical Megamenu</a></li>-->
+			<li><a href="#apollocountdown" title="Apollo Product Count Down">Apollo Product Count Down</a></li>
+			<li><a href="#apollopnewsletter" title="Apollo Popup Newsletter">Apollo Popup Newsletter</a></li>
+			<li><a href="#sidebar" title="SideBar">SideBar</a></li>
+			<li><a href="#filter" title="Filter">Filter</a></li>
+			<li><a href="#cart" title="Cart">Cart</a></li>
+			<li><a href="#currencies" title="Block Currrencies">Block Currrencies</a></li>
+			<li><a href="#ceo" title="Ceo">Ceo</a></li>
+			<li><a href="#checkout" title="Checkout">Checkout</a></li>
+			<li style="background-color: coral"><a href="#theme_sections_overview" title="Theme Section overview" style="background-color: coral; color: white"	>Theme Sections overview</a></li>
+			<li><a href="#header" title="Header">Header</a></li>
+			<li><a href="#slideshow" title="Slideshow">Slideshow</a></li>
+			<!--<li><a href="#listcollection" title="List collection">List collection</a></li>-->
+			<li><a href="#gallery" title="Gallery">Gallery</a></li>
+			<!--<li><a href="#imagewithtext" title="Image with text">Image with text</a></li>-->
+			<!--<li><a href="#imagewithtextoverlay" title="Image with text overlay">Image with text overlay</a></li>-->
+			<li><a href="#productlist" title="Product list">Product list</a></li>
+			<!--<li><a href="#testimonials" title="Testimonials">Testimonials</a></li>-->
+			<!--<li><a href="#brandlogo" title="Logo list">Brand logo</a></li>-->
+			<!--<li><a href="#featureproduct" title="featureproduct">Feature product</a></li>-->
+			<!--<li><a href="#producttab" title="Product tabs">Product tabs</a></li>-->
+			<li><a href="#blogpost" title="Blog Posts">Blog Posts</a></li>
+			<li><a href="#testimonial" title="testi">Testimonial and Instagram</a></li>
+			<li><a href="#productpage" title="Product Page">Product Pages</a></li>
+			<li><a href="#collectionspage" title="Product">Collection Pages</a></li>
+			<li><a href="#blogpage" title="Blog Pages">Blog Pages</a></li>
+			<li><a href="#collectionspage" title="Collection pages">Collection pages</a></li>
+			<li><a href="#productpage" title="Product pages">Product pages</a></li>
+			<li><a href="#footer" title="Footer">Footer</a></li>
+		</ul>
+		<div id="documenter_copyright">Copyright Apollo Theme 2015<br>
+		made with the <a href="http://rxa.li/documenter">Documenter v2.0</a> 
+		</div>
+	</div>
+	<div id="documenter_content">
+		<section id="documenter_cover">
+			<h1>Pi-bags theme</h1>
+			<h2>Shopify Responsive Theme - Userguide </h2>
+			<div id="documenter_buttons"></div>
+			<hr>
+			<ul>
+				<li>Created: 06/02/2017</li>
+				<li>By: Apollotheme</li>
+			</ul>
+			<div>
+				<p>THANK YOU FOR PURCHASING OUR THEME!</p>
+				<p>Here are some basics on installing, configuring and customizing the Apollotheme,</p>
+				BEFORE WE GO
+				<p>The theme and the sample data is provided "as is". Customizing code and other design related issues can be done as freelance work on a $50-100 hourly rate only with Paypal and/or Skrill, if Apollo Theme Pi-bags's available.
+				If you are new to Shopify, please understand I cannot fix your site for free. Apollotheme would love to help everyone but there is no time. I suggest reading documentation available online regarding using Shopify, server requirements, etc. </p>
+				<p>If you like this theme please rate it.</p>
+				<p>Have a wonderful rest of your day!</p>
+				<a href="http://apollotheme.com/" target="_eblank">Apollotheme Team</a>
+			</div>
+		</section>
+		<section id="overview">
+			<div class="page-header"><h3>Overview</h3><hr class="notop"></div>
+			<h3>THEME INTRODUCTION</h3>
+			<div>&nbsp;</div>
+			<div>Responsive Shopify theme &quot;Apollo Theme Pi-bags&quot; is an elegant eCommerce Shopify Apollo Theme Pi-bags theme that charms your stores with the professional design, a sleek layout and functional features. The site makeover is well suited for Apollo Theme Pi-bags about hats.</div>
+			<div>&nbsp;</div>
+			<div>At the first glance, you may fall for the beautiful imagery display of &quot;Apollo Theme Pi-bags&quot; which is catchy, smooth and mostly animated. &quot;Apollo Theme Pi-bags&quot; supports responsive web design along with Off-canvas menu for mobile device accessibility.&quot;Apollo Theme Pi-bags&quot; also settings to get your store in multiple store views.</div>
+		</section>
+		<section id="getting_started">
+			<div class="page-header"><h3>Getting Started</h3><hr class="notop"></div>
+			<h4 id="getting_started_getting_started">Getting Started</h4>
+			<div>Getting up and running with Providence is quick and easy. Simply create a Shopify account, purchase the theme and upload it. You&#39;ll then have the opportunity to customize it to your liking before publishing it as your main theme.</div>
+			<div>&nbsp;</div>
+			<div>If that sounds like a lot, don&#39;t worry&hellip; each step is outlined in detail below and it&#39;s entirely possible to go from scratch to a store running Providence in under ten minutes!</div>
+			<div>&nbsp;</div>
+			<h4 id="getting_started_creating_a_shopify_account">Creating a Shopify Account</h4>
+			<div>
+				<div>If you already have a Shopify account then you can skip ahead to the next section. If you&#39;re considering setting up a store but haven&#39;t done so yet, read on.</div>
+				<div>&nbsp;</div>
+				<div>Shopify is a hosted ecommerce solution that allows you to set up and run your own online store. Pick an ecommerce website template (preferably from us!), list your products, accept credit card orders, and ship your goods &mdash; all with a few clicks of the mouse. With Shopify it&#39;s easy to sell online and there&#39;s no software to download or maintain.</div>
+				<div>&nbsp;</div>
+				<div>Interested in giving Shopify a try? Click the button below for a free 14 day trial.</div>
+				<div class="panel bg-primary text-center padded-300" style="box-sizing: border-box; margin: 2.5em 0px 2em; padding: 3em; direction: ltr; border: 1px none rgb(213, 216, 223); color: rgb(255, 255, 255); position: relative; border-top-left-radius: 3px; border-top-right-radius: 3px; border-bottom-right-radius: 3px; border-bottom-left-radius: 3px; font-family: Proxima-Nova, 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 16px; line-height: 16px; text-align: center !important; background: rgb(54, 62, 69);">
+					<p class="text-large fw-300" style="box-sizing: border-box; margin: 0px; padding: 0px; direction: ltr; font-family: inherit; font-size: 1.125em; line-height: 1.6; text-rendering: optimizelegibility;">
+						<span style="box-sizing: border-box;">Start a free, no-risk, 14 day Shopify trial.</span>&nbsp;<a class="button turquoise fw-300" data-target="new-window" href="http://www.shopify.com/" style="box-sizing: border-box; color: rgb(255, 255, 255); text-decoration: none; line-height: normal; -webkit-transition: background-color 0.15s, box-shadow 0s, top 0s; transition: background-color 0.15s, box-shadow 0s, top 0s; border: 0px none rgb(32, 36, 40); cursor: pointer; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; margin: 0px 0px 0px 2em; position: relative; display: inline-block; padding: 1.4em 1.4em 1.2em; font-size: 0.9375em; -webkit-appearance: none; -webkit-box-shadow: rgba(255, 255, 255, 0.498039) 0px 1px 0px inset; box-shadow: rgb(76, 168, 119) 0px 0.15em 0px; text-shadow: rgba(0, 0, 0, 0.0980392) 1px 1px; border-top-left-radius: 3px; border-top-right-radius: 3px; border-bottom-right-radius: 3px; border-bottom-left-radius: 3px; background: rgb(79, 196, 134);" target="new-window">Create your store now</a>
+					</p>
+					<div>&nbsp;</div>
+				</div>
+			</div>
+			<h4 id="getting_started_purchasing_providence">Purchasing Providence</h4>
+			<p>You could buy theme at providers such as: <strong><a href="http://themeforest.com">ThemeForest</a> , <a href="http://themes.shopify.com">Shopify</a>&nbsp;...</strong></p>
+			<h4 id="getting_started_installing_providence">Installing Providence</h4>
+			<div>After you have followed the &#39;Purchasing Providence&#39; steps above, you can download your theme and easily install your own theme for your online store based on our guideline below.</div>
+			<div>&nbsp;</div>
+			<p>&nbsp;</p>
+		</section>
+		<section id="theme_imagesize">
+			<div class="page-header"><h3>Size Image Sample</h3><hr class="notop"></div>
+			<div>- Below is the image size we used in demo (You can refer them to build your website)</div>
+			<div>- You must upload/import images had the same size. The product’s image must had the same ratio.</div>
+			<div>- Ratio = (Width/height). Example: Product image had size (400px x 200px) => ratio = 400/200 = 2. You must upload all product image for website has ratio = 2.</div>
+			<h4>I. Apollo Theme Pi-bags </h4>
+			<table class="table table-bordered">
+				<thead>
+					<tr>
+						<th>STT</th>
+						<th>Image Name</th>
+						<th>Image Size</th>
+						<th>Demo</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td scope="row">1</td>
+						<td>Slideshow Image</td>
+						<td>1920 x 768 (pixels)</td>
+						<td><a class="img-demo" href="assets/images/sampleimage-01.jpg" target="_eblank">View image</a></td>
+					</tr>
+					<tr>
+						<td scope="row">2</td>
+						<td>Product Image</td>
+						<td>750 x 834 (pixels)</td>
+						<td><a class="img-demo" href="assets/images/sampleimage-02.jpg" target="_eblank">View image</a></td>
+					</tr>
+					<tr>
+						<td scope="row">3</td>
+						<td>Collection List</td>
+						<td>370 x 370(pixels)</td>
+						<td><a class="img-demo" href="assets/images/sampleimage-03.jpg" target="_eblank">View image</a></td>
+					</tr>
+					<tr>
+						<td scope="row">4</td>
+						<td>Gallery</td>
+						<td>370 x 300 (pixels) vs 370 x 400 (pixels)</td>
+						<td><a class="img-demo" href="assets/images/sampleimage-04.jpg" target="_eblank">View image</a></td>
+					</tr>
+					<tr>
+						<td scope="row">5</td>
+						<td>Banner</td>
+						<td>1170 x 150 (pixels)</td>
+						<td><a class="img-demo" href="assets/images/sampleimage-05.jpg" target="_eblank">View image</a></td>
+					</tr>
+					<tr>
+						<td scope="row">5</td>
+						<td>Feature image</td>
+						<td>585 x 420 (pixels)</td>
+						<td><a class="img-demo" href="assets/images/sampleimage-06.jpg" target="_eblank">View image</a></td>
+					</tr>
+				</tbody>
+		    </table>
+		</section>
+		<section id="theme_install">
+			<div class="page-header"><h3>Installation</h3><hr class="notop"></div>
+			<h4>I. Install theme</h4>
+			<div>If you are new with Shopify. We advise reading and familiarizing yourself with the <a href="http://docs.shopify.com/manual" title="Shopify Manual">Shopify Manual</a>.</div>
+			<br />
+			<div>1. To install the theme, log in to your Shopify store and go to the Themes. From there, click on Upload a Theme and upload the .zip file from the ‘upload’ folder included with this package.</div>
+			<p><img alt="Upload theme" src="assets/images/theme-01.jpg" /></p>
+			<p><img alt="Upload theme" src="assets/images/theme-02.jpg" /></p>
+			<div>2. In this step, you select button Publish theme what you have just upload.</div>
+			<p><img alt="Upload theme" src="assets/images/theme-03.jpg" /></p>
+			<p><img alt="Upload theme" src="assets/images/theme-04.jpg" /></p>
+			<br/>
+			<h4>II. Install Apps</h4>
+			<h5>1. Product Review</h5>
+			<div>To enable product review, please install app: Product Review made by Shopify</div>
+			<p><a title="Get apps" href="https://apps.shopify.com/product-reviews" target="_eblank">Get App - Product Reviews</a></p>
+			<br/>
+			<h5>2. Ap Quick View</h5>
+			<div>To enable Quickview. You can enable Quickview or Use APP AP Quick View.</div>
+			<p><a title="Get apps" href="https://apps.shopify.com/ap-quick-view" target="_eblank">Get App - Ap Quick View</a></p>
+			<br/>
+			<h4>III. Edit Currency</h4>
+			<div>- Goto: Admin -> Settings -> Gereral</div>
+			<div>- Scroll down to Standards & formats area, you'll see your <strong>Currency</strong> setting.</div>
+			<p><img alt="Upload theme" src="assets/images/theme-05.jpg" /></p>
+			<div>- You select <strong>Currency Formatting</strong></div>
+			<div>- Change <strong>HTML with currency</strong> and <strong>HTML without currency</strong> elements in the dialog.</div>
+			<p><img alt="Upload theme" src="assets/images/theme-06.jpg" /></p>
+			<p>- <strong>HTML with currency</strong></p>
+			<textarea name="" class="box_disable"><span class='money'>${{amount}} USD</span></textarea>
+			<p>- <strong>HTML without currency</strong></p>
+			<textarea name="" class="box_disable"><span class='money'>${{amount}}</span></textarea>
+			<h4>IV. Account</h4>
+			<div>- Goto: Admin -> Settings -> Checkout</div>
+			<div>- You select <strong>Accounts are optional</strong></div>
+			<p><img alt="Upload theme" src="assets/images/theme-07.jpg" /></p>
+			<h4>V. Creat page</h4>
+			<h5>1. Contact us</h5>
+			<div>- Goto: Admin -> Pages -> Add a page</div>
+			<p><img alt="Upload theme" src="assets/images/theme-08.jpg" /></p>
+			<p><img alt="Upload theme" src="assets/images/theme-09.jpg" /></p>
+			<h5>2. Wish list</h5>
+			<div>- Goto: Admin -> Pages -> Add a page</div>
+			<p><img alt="Upload theme" src="assets/images/theme-10.jpg" /></p>
+			<h4>VI. Import Data Product Sample</h4>
+			<div>- Goto: Admin -> Products -> Import</div>
+			<div>- In popup window, you selected file product sample import.</div>
+			<p><img alt="Upload theme" src="assets/images/theme-11.jpg" /></p>
+		</section>
+		<h1> Reneral settings review</h1>
+		<section id="theme_settings_overview">
+			<div class="page-header"><h3>Theme Settings overview</h3><hr class="notop"></div>
+			<p><span style="color: rgb(0, 0, 0); font-family: Arial, Arial, Helvetica, sans-serif; font-size: 13px; line-height: 22px;">Below you can see a screen shot of the Theme settings area within the Apollo Theme Pi-bags Shopify Theme.&nbsp; - Goto: Admin -> Store -> Theme -> Customize Theme -> General settings</span><br style="color: rgb(0, 0, 0); font-family: Arial, Arial, Helvetica, sans-serif; font-size: 13px; line-height: 22px;">
+				<span style="color: rgb(0, 0, 0); font-family: Arial, Arial, Helvetica, sans-serif; font-size: 13px; line-height: 22px;">The following values can be adjusted to customise the look and feel of your store.</span></p>
+			<p><span style="color: rgb(0, 0, 0); font-family: Arial, Arial, Helvetica, sans-serif; font-size: 13px; line-height: 22px;"><img alt="" src="assets/images/theme-12.jpg"></span></p>
+			<p><span style="color: rgb(0, 0, 0); font-family: Arial, Arial, Helvetica, sans-serif; font-size: 13px; line-height: 22px;"><img alt="" src="assets/images/theme-13.jpg"></span></p>
+			<br />
+			<h4>Settings Color</h4>
+			<p><span style="color: rgb(0, 0, 0); font-family: Arial, Arial, Helvetica, sans-serif; font-size: 13px; line-height: 22px;">-General Setting -> Color Apollotheme</span></p>
+			<p><img alt="Upload theme" src="assets/images/theme-14.jpg" /></p>
+			<h4>Typography</h4>
+			<p><span style="color: rgb(0, 0, 0); font-family: Arial, Arial, Helvetica, sans-serif; font-size: 13px; line-height: 22px;">-General Setting -> Typography Apollotheme</span></p>
+			<p><img alt="Upload theme" src="assets/images/theme-15.jpg" /></p>
+		</section>
+		<section id="apollo_theme_config">
+			<div class="page-header"><h3>Apollo Theme Configuration</h3><hr class="notop"></div>
+			<div>- General Setting -> Apollo Theme Configuration</div>
+			<div>- Header Style: Float style(Float Header, Float Top Bar), Header style list(Header style one, ...)</div>
+			<div>- Layout mode(Full width, Box large, Box medium,...)</div>
+			<div>- Image Size: System will get longest side of the image.</div>
+			<div>Ex: You add product image 500px x 800px and select Large(480px x 480px), Product image size is 300px x 480px</div>
+			<div>Ex: You add product image 800px x 500px and select Large(480px x 480px), Product image size is 480px x 300px</div>
+			<p><img alt="Upload theme" src="assets/images/theme-16.jpg" /></p>
+			<p>- You can config ON or OFF panel tool</p>
+			<p>- You can config ON or OFF Quick view</p>
+			<p>- You can config ON or OFF Review</p>
+			<p>- You can config ON or OFF Wishlist</p>
+			<p>- You can config ON or OFF App Compare</p>
+			<p>- You can show variant of item product and Quantity Product item</p>
+			<div>- You can config show more images</div>
+			<p><img alt="Upload theme" src="assets/images/theme-17.jpg" /></p>
+			<p><img alt="Upload theme" src="assets/images/theme-18.jpg" /></p>
+		</section>
+		<section id="apollo_mengaenu">
+			<div class="page-header"><h3>Apollo Megamenu</h3><hr class="notop"></div>
+			<h4>1.First step: You create main menu for your shop</h4>
+			<div>- Main menu</div>
+			<p><img alt="Upload theme" src="assets/images/theme-19.jpg" /></p>
+			<div>- From <strong>Navigation</strong> at Shopify Admin, you choose <strong>Edit link list</strong> Main menu. </div>
+			<p><img alt="Upload theme" src="assets/images/theme-20.jpg" /></p>
+			<div>- This is list of main menu of your shop.</div>
+			<p><img alt="Upload theme" src="assets/images/theme-21.jpg" /></p>
+			<h4>2.Dropdown menu: </h4>
+			<div><strong>a. Must identify what menu item has dropdown menu.</strong></div>
+			<p><img alt="Upload theme" src="assets/images/theme-22.jpg" /></p>
+			<div><strong>b. Create dropdown menu.</strong></div>
+			<div>- From the Navigation in the Shopify Admin, create a new "link list". The title of this "link list" must match the name of menu item has dropdown menu (Item name of Main menu, We have identified above)</div>
+			<div>- Create Dropdown Menu. Admin -> Navigation -> <strong>"Add menu"</strong></div>
+			<p><img alt="Upload theme" src="assets/images/theme-23.jpg" /></p>
+			<div><strong>Create a new 'link list'.</strong></div>
+			<p><img alt="Upload theme" src="assets/images/theme-24.jpg" /></p>
+			<p><img alt="Upload theme" src="assets/images/theme-25.jpg" /></p>
+			<h4>3.Megamenu</h4>
+			<div>- Go to: Shopify Admin -> Themes -> Customize Theme -> General settins -> Apollo Megamenu</div>
+			<p><img alt="Upload theme" src="assets/images/theme-26.jpg" /></p>
+			<div>- Must identify what menu item has megamenu</div>
+			<p><img alt="Upload theme" src="assets/images/theme-27.jpg" /></p>
+			<p><img alt="Upload theme" src="assets/images/theme-28.jpg" /></p>
+			<div>- In Customize Theme -> General settins -> Apollo Megamenu, scroll to Megamenu item. Select "<strong>Enable megamenu item</strong>" and input name menuitem of Mainmenu has Megamenu.</div>
+			<div>+ If megamenu fullwidth, you must select <strong>"Megamenu Fullwidth"</strong>. If not, you must uncheck and input width of megamenu.</div>
+			<p><img alt="Upload theme" src="assets/images/theme-29.jpg" /></p>
+			<div>- Each Megamenu has some elements as: Block links, Block Video, Block products, Block Html.</div>
+			<p><img alt="Upload theme" src="assets/images/theme-30.jpg" /></p>
+			<div>- To set up block links, you access to Shopyfy Admin -> Navigation to start</div>
+			<br/>
+			<div><strong>a. Block links</strong></div>
+			<div>- You can config it. At Apollo Megamenu scroll to "Block links"</div>
+			<p><img alt="Upload theme" src="assets/images/theme-31.jpg" /></p>
+			<div class="p-l-30">
+				<p>+) <strong>Active:</strong> You can active block links by Select/Unselect <strong>"Megamenu blocklinks enable"</strong></p>
+				<p>+) <strong>Columns of block links: </strong>Choose the width of "Block links" in a Megamenu. (Columns bootstrap)</p>
+				<p>+) <strong>Columns links of block links: </strong>Choose the width of "List Links" in a "Block links"</p>
+			</div>
+			<p><img alt="Upload theme" src="assets/images/theme-32.jpg" /></p>
+			<p><img alt="Upload theme" src="assets/images/theme-image-link.jpg" /></p>
+			<div>- To Create Block links. Goto: Admin -> Navigation -> Add new link list</div>
+			<div class="p-l-30">
+				<p>Example: Create Two Link List for megamenu of Shop </p>
+				<p>1.) Shop for home</p>
+				<p>+) Name: Shop (Menu item has mega menu)</p>
+				<p>+) List Links: Collection</p>
+				<p>2.) Collection</p>
+				<p>+) Name: Colection (Name of parent link)</p>
+				<p>+) List Links: Colection full width, Colection sidebar left, Colection sidebar right,...</p>
+			</div>
+			<p><img alt="Upload theme" src="assets/images/theme-33.jpg" /></p>
+			<p><img alt="Upload theme" src="assets/images/theme-34.jpg" /></p>
+			<br/>
+			<div><strong>b. Block Video</strong></div>
+			<div>- At Apollo Megamenu scroll to "Block video"</div>
+			<div class="p-l-30">
+				<p>+) <strong>Active:</strong> You can active block video by Select/Unselect <strong>"Megamenu video enable"</strong></p>
+				<p>+) <strong>Columns of block video: </strong>Choose the width of "Block video" in a Megamenu. (Columns bootstrap)</p>
+				<p>+) <strong>Megamenu video content: </strong>Enter CODE video form Youtube, vimeo ... or you can use shortcode Youtube.</p>
+			</div>
+			<p><img alt="Upload theme" src="assets/images/theme-35.jpg" /></p>
+			<div><strong>c. Block Products</strong></div>
+			<div>- At Apollo Megamenu scroll to "Block products"</div>
+			<div class="p-l-30">
+				<p>+) <strong>Active:</strong> You can active block product by Select/Unselect <strong>"Megamenu product enable"</strong></p>
+				<p>+) <strong>Columns of block product: </strong>Choose the width of "Block product" in a Megamenu. (Columns bootstrap)</p>
+				<p>+) <strong>Megamenu product title: </strong>Enter title for Block product.</p>
+				<p>+) <strong>Megamenu product: </strong>Select one collections for Block product.</p>
+				<p>+) <strong>Megamenu product number: </strong>Number product display in a Block product.</p>
+			</div>
+			<p><img alt="Upload theme" src="assets/images/theme-36.jpg" /></p>
+			<p><img alt="Upload theme" src="assets/images/theme-37.jpg" /></p>
+			<div><strong>d. Block HTML</strong></div>
+			<div>- At Apollo Megamenu scroll to "Block html"</div>
+			<div class="p-l-30">
+				<p>+) <strong>Active:</strong> You can active block html by Select/Unselect <strong>"Megamenu html enable"</strong></p>
+				<p>+) <strong>Columns of block html: </strong>Choose the width of "Block html" in a Megamenu. (Columns bootstrap)</p>
+				<p>+) <strong>Megamenu html title: </strong>Enter title for Block html.</p>
+				<p>+) <strong>Megamenu html image: </strong>Upload image for Block html.</p>
+				<p>+) <strong>Megamenu html description: </strong>Enter description for Block html.</p>
+			</div>
+			<p><img alt="Upload theme" src="assets/images/theme-38.jpg" /></p>
+		</section>
+		<!--<section id="apolloverticalmenu">-->
+			<!--<div class="page-header"><h3>Apollo Vertical Megamenu</h3><hr class="notop"></div>-->
+			<!--<div>- Goto: Admin -> Customize Theme -> General settings -> Apollo Vertical Megamenu</div>-->
+			<!--<p><img alt="Upload theme" src="assets/images/theme-83.jpg" /></p>-->
+			<!--<br/>-->
+			<!--<h4>1. General Setting</h4>-->
+			<!--<div>- Goto: Admin -> Customize Theme -> Apollo Vertical Megamenu -> Scroll to block "General Setting"</div>-->
+			<!--<div class="p-l-30">-->
+				<!--<p>+) <strong>Active:</strong> You can active Block by Select/Unselect <strong>"Enable Vertical Megamenu"</strong></p>-->
+				<!--<p>+) <strong>Vertical Menu Link List: </strong> Select link list for vertical menu. (Create Link List. Goto: Admin -> Navigation -> Add a link list)</p>-->
+				<!--<p>+) <strong>Vertical Menu Title: </strong>Title of block.</p>-->
+			<!--</div>-->
+			<!--<p><img alt="Upload theme" src="assets/images/theme-84.jpg" /></p>-->
+			<!--<h4>2. Color</h4>-->
+			<!--<div>- Goto: Admin -> Customize Theme -> General settings -> Apollo Vertical Megamenu -> Scroll to block "Color"</div>-->
+			<!--<div>- You can config color for Vertical Menu (Background, Link color, Link color hover, ...)</div>-->
+			<!--<p><img alt="Upload theme" src="assets/images/theme-85.jpg" /></p>-->
+			<!--<h4>3. Icon Menu Item</h4>-->
+			<!--<div>- Goto: Admin -> Customize Theme ->  General settings -> Apollo Vertical Megamenu -> Scroll to block "Icon Menu Item"</div>-->
+			<!--<div class="p-l-30">-->
+				<!--<p>+) <strong>Active:</strong> You can use icon by Select/Unselect <strong>"Icon Menu Enable"</strong></p>-->
+				<!--<p>+) <strong>Icon Menu Color: </strong>Color of icon (If use Font Awesome).</p>-->
+				<!--<p>+) <strong>Icon Awesome Menu: </strong>Use Font Awesome Icon. You can input name icon (Ex:"truck").</p>-->
+				<!--<p>+) <strong>Icon Image Menu: </strong>If you don't use Font Awesome Icon, You can use image icon. Enable Icon Image Menu to use image icon.</p>-->
+				<!--<p>+) <strong>Icon Image: </strong>Upload image icon.</p>-->
+			<!--</div>-->
+			<!--<div>- Note: There are 10 menu icon corresponding 10 menu item</div>-->
+			<!--<p><img alt="Upload theme" src="assets/images/theme-86.jpg" /></p>-->
+			<!--<h4>4. Menu item description</h4>-->
+			<!--<div>- Goto: Admin -> Customize Theme ->  General settings -> Apollo Vertical Megamenu -> Scroll to block "Menu item description"</div>-->
+			<!--<div class="p-l-30">-->
+				<!--<p>+) <strong>Menu item description: </strong>Description for menu item.</p>-->
+				<!--<p>- Note: There are 10 description corresponding 10 menu item</p>-->
+			<!--</div>-->
+			<!--<p><img alt="Upload theme" src="assets/images/theme-87.jpg" /></p>-->
+			<!--<h4>5. MEGAMENU ITEMS</h4>-->
+			<!--<div>- Goto: Admin -> Customize Theme ->  General settings -> Apollo Vertical Megamenu -> Scroll to block "MEGAMENU ITEMS"</div>-->
+			<!--<div><strong>Similar to the config of Apollo Megamenu <a href="#apollo_mengaenu">Click here.</a></strong></div>-->
+			<!--<p><img alt="Upload theme" src="assets/images/theme-88.jpg" /></p>-->
+		<!--</section>-->
+		<section id="apollocountdown">
+			<div class="page-header"><h3>Apollo Product Count Down</h3><hr class="notop"></div>
+			<div>- Goto Customize Theme -> General settings -> Apollo Product Count Down.</div>
+			<p><img alt="Upload theme" src="assets/images/theme-39.jpg" /></p>
+			<div>- You can config Count Down display in Collection Pages or Product details Pages.</div>
+			<p><img alt="Upload theme" src="assets/images/theme-40.jpg" /></p>
+			<div><p>- You can create Deal Pages.</p>
+				<p>1) Goto: Admin shopify -> Pages -> Add a page (Add new pages)</p>
+				<p>2) - Goto Customize Theme -> General settings -> Apollo Product Count Down -> check Enable Product Count Down and Enable Collection Pages and choose one 'Collection countdown'
+			</div>
+
+			<p><img alt="Upload theme" src="assets/images/theme-41.jpg" /></p>
+			<p><img alt="Upload theme" src="assets/images/theme-42.jpg" /></p>
+		</section>
+		<section id="apollopnewsletter">
+			<div class="page-header"><h3>Apollo Popup Newsletter</h3><hr class="notop"></div>
+			<div>- Go to: Admin Shopify -> Themes -> Customize Theme -> General settings -> Apollo Popup Newsletter</div>
+			<div>- You can input Title, Description and Background image for Block</div>
+			<div>- You can config Social in Popup Newsletter.</div>
+			<div class="p-l-30">
+				<p>+) <strong>Active:</strong> You can active Popup Newsletter by Select/Unselect <strong>"Use Popup Newsletter"</strong></p>
+				<p>+) <strong>Popup Time Cookie: </strong>Enter the number of minutes that the popup will open up when customer visit the site</p>
+				<p>+) <strong>Popup Newsletter Title: </strong>Enter title for Popup Newsletter.</p>
+				<p>+) <strong>Popup Newsletter Message: </strong>Enter description for Popup Newsletter.</p>
+				<p>+) <strong>MailChimp Form Action URL: </strong>Enter Url action from MailChimp</p>
+				<p>+) <strong>Popup Newletter Background: </strong>Upload background image for Popup Newsletter</p>
+				<p>+) <strong>Social In PopupNewLetter: </strong>You can use social: Facebook, Twitter, Rss, Youtube, Google Plus, Instagram, Pinterest</p>
+			</div>
+			<p><img alt="Upload theme" src="assets/images/theme-43.jpg" /></p>
+			<p><img alt="Upload theme" src="assets/images/theme-44.jpg" /></p>
+		</section>
+		<section id="sidebar">
+			<div class="page-header"><h3>Sidebar</h3><hr class="notop"></div>
+			<p>- Sidebar for Collection page and Product detail Page</p>
+			<p><img alt="Upload theme" src="assets/images/theme-45.jpg" /></p>
+			<p><img alt="Upload theme" src="assets/images/theme-46.jpg" /></p>
+			<h4>1. Categories Block</h4>
+			<div>- Goto: Admin -> Customize Theme -> General settings -> Sidebar -> Scroll to block "Categories Block"</div>
+			<div>- You can show random Categories or Show Categories You selected.</div>
+			<div class="p-l-30">
+				<p>+) <strong>Active:</strong> You can active Block by Select/Unselect <strong>"Enable"</strong></p>
+				<p>+) <strong>Categories block title: </strong>Title for Block</p>
+				<p>+) <strong>Show Quantity Product of Category: </strong>Enable/Disable the number of products displayed next</p>
+				<p>+) <strong>Show all / Only a few categories: </strong></p>
+				<div class="p-l-30">
+					<p>_Show all: Display all product collections. You must enter the largest number of item. <strong>"Maximum categories "</strong></p>
+					<p>_Show a few: Display product collections that you choose. You enter product collections, Use "," to separate item. <strong>"List of categories"</strong></p>
+				</div>
+			</div>
+			<p><img alt="Upload theme" src="assets/images/theme-47.jpg" /></p>
+			<h4>2. Product List Sidebar</h4>
+			<div>- Goto: Admin -> Customize Theme -> General settings -> Sidebar -> Scroll to block "Product List Sidebar"</div>
+			<div class="p-l-30">
+				<p>+) <strong>Active:</strong> You can active Block by Select/Unselect <strong>"Enable Product List"</strong></p>
+				<p>+) <strong>Product List Display: </strong>You can choose two type carousel (Bootstrap Carousel, Owl Carousel)</p>
+				<div class="p-l-30">
+					<p>_Bootstrap Carousel: Don't touch. <a href="http://getbootstrap.com/javascript/#carousel" target="_eblank">Demo</a></p>
+					<p>_Owl Carousel: You can touch (Only have a row). <a href="http://owlgraphic.com/owlcarousel/#demo" target="_eblank">Demo</a></p>
+				</div>
+				<p>+) <strong>Limit: </strong>Number product limit of block.</p>
+				<p>+) <strong>Items Per Page: </strong>Number product in a tab (page).</p>
+				<p>+) <strong>Columns In Tab: </strong>Number columns product</p>
+				<p>+) <strong>Interval: </strong>Time to play carousel</p>
+				<p>+) <strong>Title Product list: </strong>Title of block product</p>
+				<p>+) <strong>Collection Product List: </strong>Choose product collections.</p>
+			</div>
+			<p><img alt="Upload theme" src="assets/images/theme-48.jpg" /></p>
+			</section>
+		<section id="filter">
+			<div class="page-header"><h3>Fillter</h3><hr class="notop"></div>
+			<div>- Goto: Admin -> Customize Theme -> General settings -> Scroll to block "Filter"</div>
+			<p>-Select the type of display Filer</p>
+			<p>a) type Top</p>
+			- Goto: Admin -> Customize Theme -> General settings -> Scroll to block "Filter" -> Filter position -> "Top"
+			<p><img alt="Upload theme" src="assets/images/theme-49-000.jpg" /></p>
+			<p>b) type Sidebar</p>
+			<p>1- Goto: Admin -> Customize Theme -> General settings -> Scroll to block "Filter" -> Filter position -> "In sidebar"</p>
+			<p>2- Goto: Admin -> Customize Theme -> General settings -> Scroll to block "Sidebar" -> Enable Sidebar Collection page</p>
+			<p><img alt="Upload theme" src="assets/images/theme-49-0000.jpg" /></p>
+			<p>- Enable or Disable block Filter</p>
+			<h4>1. Filter with tag </h4>
+			<p>- Filter with tag in product</p>
+			<P>+ In config input "[Titlle]|[prefixtag]_"</P>
+			<p><img alt="Upload theme" src="assets/images/theme-49-00.jpg" /></p>
+			<p>-Steps 2: Import Tag in Product</p>
+			<p>-Admin -> Products ->  Products -> choose a product to input tag</p>
+			<P>+ Enter the tag of the product follow Structure: "[prefixtag]_[tagname]"</P>
+			<p><img alt="Upload theme" src="assets/images/theme-49-01.jpg" /></p>
+			<p><img alt="Upload theme" src="assets/images/theme-49-02.jpg" /></p>
+			<br>
+			<p><b>* If you want to show the same image, you can add "true" in config follow Structure: "[Titlle]|[prefixtag]_true" </b></p>
+			<br>
+			<p><img alt="Upload theme" src="assets/images/theme-49-03.jpg" /></p>
+			<p> + Name image same [tagname]. The name of the image must be written in lowercase vd: green, blue, white...v.v.</p>
+			<p>	+ After upload Image on folder asset</p>
+			<p>Example: Create filter Tag Color Product By following the steps below:</p>
+			<p><img alt="Upload theme" src="assets/images/theme-49-0.jpg" /></p>
+			<p>-Steps 1: upload image color in asset follwing capture below</p>
+			<p><img alt="Upload theme" src="assets/images/theme-49.jpg" /></p>
+			<p><img alt="Upload theme" src="assets/images/theme-50.jpg" /></p>
+			<p><img alt="Upload theme" src="assets/images/theme-51-0.jpg" /></p>
+			<p><img alt="Upload theme" src="assets/images/theme-51.jpg" /></p>
+			<p>-Steps 2: Import Tag in Product</p>
+			<p>-Admin -> Products ->  Products -> choose a product to input tag</p>
+			<p><img alt="Upload theme" src="assets/images/theme-52.jpg" /></p>
+			<p>-Steps 3: Admin -> Customize Theme -> General settings -> Scroll to block "Filter" -> FILTER WITH TAG -> checkbox Enable  </p>
+			<p> - input Filter tag 1 follow tructure  "Color|color_|true".</p>
+			<p><img alt="Upload theme" src="assets/images/theme-53.jpg" /></p>
+			<h4>(*) Themes installed app "ap multiple language" need to add "en" in front of the tag structure: "[code]_[prefixtag]_[tagname]" Inside where [code] will correspond to each language</h4>
+			<p>- to know the code: Admin -> App -> Ap Multi-language </p>
+			<p>- We can see [code] same capture below</p>
+			<p><img alt="Upload theme" src="assets/images/theme-54.jpg" /></p>
+			<p>- Enter tag in product </p>
+			<p><img alt="Upload theme" src="assets/images/theme-55.jpg" /></p>
+			<p>Same for all filter tag</p>
+			<p><img alt="Upload theme" src="assets/images/theme-56.jpg" /></p>
+		</section>
+		<section id="cart">
+			<div class="page-header"><h3>Cart</h3><hr class="notop"></div>
+			<p>- Addmin -> Customize Theme -> General settings -> cart</p>
+			<div>- You can config cart </div>
+			<div class="p-l-30">
+				<p>+) <strong>Enable Cart:</strong> enable and disable cart </p>
+				<p>+) <strong>Show Mini Card:</strong> enable or disable Mini cart. </p>
+				<p>+) <strong>Count Number Product:</strong> enable or disable Count number product. </p>
+				<p><img alt="Upload theme" src="assets/images/theme-57.jpg" /></p>
+				<p>+) <strong>DRAWER SETTING</strong></p>
+				<p><img alt="Upload theme" src="assets/images/theme-58.jpg" /></p>
+				<p>+) <strong>Free ship</strong></p>
+				+a) Go to: Admin -> Settings -> shipping -> Add shipping zone -> Add rate -> input name + Minimum order price + check rate
+				+b) Go to: Admin -> customize -> General settings -> cart -> Free ship -> input Free ship with total price (Free ship with total price = Minimum order price)
+				<p><img alt="Upload theme" src="assets/images/theme-58-01.jpg" /></p>
+			</div>
+		</section>
+		<section id="currencies">
+			<div class="page-header"><h3>Block Currrencies</h3><hr class="notop"></div>
+			<p>Go to Themes &gt; Customize Theme &gt;&nbsp; General settings &gt;<strong>Block Currrencies</strong>&nbsp;section.</p>
+			<p><img alt="Upload theme" src="assets/images/theme-78.jpg" /></p>
+		</section>
+		<section id="ceo">
+			<div class="page-header"><h3>SEO</h3><hr class="notop"></div>
+			<div>- Goto: Admin -> Customize Theme -> General settings -> SEO</div>
+			<p><img alt="Upload theme" src="assets/images/theme-ceo.jpg" /></p>
+		</section>
+		<section id="checkout">
+			<div class="page-header"><h3>Checkout</h3><hr class="notop"></div>
+			<p>You can custom checkout page with option : logo , background-color ...</p>
+			<p>Go to Themes &gt; Customize Theme &gt;&nbsp; General settings &gt; <strong>Checkout</strong>&nbsp;section.</p>
+			<p><img alt="Upload theme" src="assets/images/theme-79.jpg" /></p>
+			<h4>1. Banner</h4>
+			<div>- Goto: Admin -> Customize Theme -> Checkout -> Scroll to block "Banner"</div>
+			<div class="p-l-30">
+				<p>+) <strong>Use a custom background:</strong> You can Enable/Disable Use a custom background.</p>
+				<p>+) <strong>Background image: </strong>Upload custom background if you use it.</p>
+				<p>+) <strong>Background color: </strong>Background color for checkout page.</p>
+			</div>
+			<p><img alt="Upload theme" src="assets/images/theme-80.jpg" /></p>
+			<h4>2. Logo</h4>
+			<div>- Goto: Admin -> Customize Theme -> Checkout -> Scroll to block "Logo"</div>
+			<div class="p-l-30">
+				<p>+) <strong>Image:</strong> You can choose logo for checkout page. There are type: None, Custom, Storefront</p>
+				<p>+) <strong>Custom image: </strong>Upload custom logo if you choose Custom.</p>
+				<p>+) <strong>Tagline: </strong>Text under your logo.</p>
+			</div>
+			<p><img alt="Upload theme" src="assets/images/theme-81.jpg" /></p>
+			<h4>2. Colors</h4>
+			<div>- Goto: Admin -> Customize Theme -> Checkout -> Scroll to block "Colors"</div>
+			<div class="p-l-30">
+				<p>+) <strong>Accents :</strong> You can change code color for /p>
+				<p>+) <strong>Custom image: </strong>Upload custom logo if you choose Custom.</p>
+				<p>+) <strong>Call to action: </strong>Text under your logo.</p>
+			</div>
+			<p><img alt="Upload theme" src="assets/images/theme-82.jpg" /></p>
+		</section>
+		<section id="social">
+			<div class="page-header"><h3>Block Social</h3><hr class="notop"></div>
+			<div>- Goto: Admin -> Customize Theme -> General settings -> Social</div>
+			<div class="p-l-30">
+				<p>+) <strong>Active:</strong> You can active Block by Select/Unselect <strong>"Show social media links"</strong></p>
+				<p>+) <strong>Social media title: </strong>Title of Block</p>
+				<p>+) <strong>Facebook link: </strong>Enter your Facebook link.</p>
+				<p>+) <strong>Twitter link: </strong>Enter your Twitter link.</p>
+				<p>+) <strong>Instagram link: </strong>Enter your Instagram link.</p>
+				<p>+) <strong>Pinterest link: </strong>Enter your Pinterest link.</p>
+				<p>+) <strong>Rss link: </strong>Enter your Rss link.</p>
+				<p>+) <strong>Youtube link: </strong>Enter your Youtube link.</p>
+				<p>+) <strong>Google Plus link: </strong>Enter your Google Plus link.</p>
+			</div>
+			<p><img alt="Upload theme" src="assets/images/theme-91.jpg" /></p>
+		</section>
+		<section id="theme_sections_overview">
+			<h1 > section settings review</h1>
+			<div>
+				<p>- Go to: Admin -> customize -> Sections</p>
+				<p>- In page index  you can change the position between the section ( except Header & Footer )  </p>
+				<p>-Add section or delete section</p>
+				<p><img alt="Upload theme" src="assets/images/theme-section.jpg" /></p>
+			</div>
+		</section>
+		<section id="header">
+			<div class="page-header"><h3>Header</h3><hr class="notop"></div>
+			<p>- Go to: Admin -> customize -> Sections -> Scroll to block "Header" </p>
+			<div class="p-l-30">
+				<p>+ You can Config header Infor</p>
+				<p>+ You can change Layout Header</p>
+				<p>+ You can change logo</p>
+				<p><img alt="Upload theme" src="assets/images/theme-header.jpg" /></p>
+			</div>
+		</section>
+		<section id="slideshow">
+			<div class="page-header"><h3>Slideshow</h3><hr class="notop"></div>
+			<p>-Add slideshow:  Admin -> customize -> Sections -> Add sections -> slideshow</p>
+			<p>- Go to config: Admin -> customize -> Sections -> Scroll to block "Slideshow" </p>
+			<div class="p-l-30">
+				<p>+ You can On or Off auto rotate slides </p>
+				<p>+ You can change time rotate</p>
+				<p>+ You can change height section slideshow</p>
+				<p>+ You can change font size text slideshow</p>
+				<p>+ You can change type Navigator</p>
+				<p>+ You can change position caption</p>
+				<p><img alt="Upload theme" src="assets/images/theme-slideshow.jpg" /></p>
+				<p>- to add slideshows, then click "Add content" -> click video or image</p>
+			</div>
+		</section>
+		<!--<section id="listcollection">-->
+			<!--<div class="page-header"><h3>Collection List</h3><hr class="notop"></div>-->
+			<!--<p>-Add Collection list:  Admin -> customize -> Sections -> Add sections -> collection list index</p>-->
+			<!--<p>- Go to: Admin -> customize -> Sections -> Scroll to block "Collection List index" </p>-->
+			<!--<div class="p-l-30">-->
+				<!--<p>+ Heading: Title for block Collection list </p>-->
+				<!--<p>+ Collections per row: Show number item colelction per row</p>-->
+				<!--<p>+ You can delete item collection: click "delete"</p>-->
+				<!--<p>+ You can Add item collection: click "Add collection" </p>-->
+
+				<!--<p><img alt="Upload theme" src="assets/images/theme-listcollection.jpg" /></p>-->
+			<!--</div>-->
+		<!--</section>-->
+		<section id="gallery">
+			<div class="page-header"><h3>Banner</h3><hr class="notop"></div>
+			<p>-Add Gallery:  Admin -> customize -> Sections -> Add sections -> Banner</p>
+			<p>- Go to config: Admin -> customize -> Sections -> Scroll to block "Banner" </p>
+			<div class="p-l-30">
+				<p>+ You can change height image </p>
+				<p>+ You can Add or delete image</p>
+				<p><img alt="Upload theme" src="assets/images/theme-gallery.jpg" /></p>
+			</div>
+		</section>
+		<!--<section  id="imagewithtext">-->
+			<!--<div class="page-header"><h3>Image with text</h3><hr class="notop"></div>-->
+			<!--<p>-Add Image with text:  Admin -> customize -> Sections -> Add sections -> "Image with text"</p>-->
+			<!--<p>- Go to config: Admin -> customize -> Sections -> Scroll to block "Image with text" </p>-->
+			<!--<div class="p-l-30">-->
+				<!--<p>+ Layout: change Layout right or left</p>-->
+				<!--<p>+ Heading: Title section </p>-->
+				<!--<p>+ Text: Description section</p>-->
+				<!--<p><img alt="Upload theme" src="assets/images/theme-gallery.jpg" /></p>-->
+			<!--</div>-->
+		<!--</section>-->
+		<!--<section id="imagewithtextoverlay">-->
+			<!--<div class="page-header"><h3>Image with text overlay</h3><hr class="notop"></div>-->
+			<!--<p>-Add Image with text overlay:  Admin -> customize -> Sections -> Add sections -> "Image with text overlay"</p>-->
+			<!--<p>- Go to config: Admin -> customize -> Sections -> Scroll to block "Image with text overlay" </p>-->
+			<!--<div class="p-l-30">-->
+				<!--<p>+ Layout: change Layout right or left</p>-->
+				<!--<p>+ Heading: Title section </p>-->
+				<!--<p>+ Text: Description section</p>-->
+				<!--<p><img alt="Upload theme" src="assets/images/theme-imagewithtextoverlay.jpg" /></p>-->
+			<!--</div>-->
+		<!--</section>-->
+		<section id="productlist">
+			<h4> Product List</h4>
+			<p>-Add Product list:  Admin -> customize -> Sections -> Add sections -> "collection product list"</p>
+			<div>- Go to config: Admin -> Customize Theme -> Sections -> Product List</div>
+			<div class="p-l-30">
+				<p>+) On-Off Banner</p>
+				<p>+) <strong>Product List Display: </strong>You can choose two type carousel (Bootstrap Carousel, Slick)</p>
+				<div class="p-l-30">
+					<p>_Bootstrap Carousel: Don't touch. <a href="http://getbootstrap.com/javascript/#carousel" target="_eblank">Demo</a></p>
+					<p>_Slick: You can touch. <a href="http://kenwheeler.github.io/slick/" target="_eblank">Demo</a></p>
+				</div>
+				<p>+) <strong>Limit: </strong>Number product limit of block.</p>
+				<p>+) <strong>Items Per Page: </strong>Number product in a tab (page).</p>
+				<p>+) <strong>Columns In Tab: </strong>Number columns product</p>
+				<p>+) <strong>Interval: </strong>Time to play carousel</p>
+				<p>+) <strong>Slider To Scroll: </strong> of slides to scroll</p>
+				<p>+) <strong>Title Product list: </strong>Title of block product</p>
+				<p>+) <strong>Collection Product List: </strong>Choose product collections.</p>
+			</div>
+			<div><strong>Note: The products of this block is the discounted products. You must add the count down for the products in the collection of your choice. <a href="#apollocountdown">View Add Product Countdown</a></strong></div>
+			<p><img alt="Upload theme" src="assets/images/theme-productlist.jpg" /></p>
+		</section>
+		<!--<section id="testimonials">-->
+			<!--<div class="page-header"><h3>Testimonials</h3><hr class="notop"></div>-->
+			<!--<p>- Go to: Admin -> customize -> Sections -> Scroll to block "Testimonials" </p>-->
+			<!--<div class="p-l-30">-->
+				<!--<p><img alt="Upload theme" src="assets/images/theme-testimonials.jpg" /></p>-->
+			<!--</div>-->
+		<!--</section>-->
+		<!--<section id="brandlogo">-->
+			<!--<div class="page-header"><h3>Brand logo</h3><hr class="notop"></div>-->
+			<!--<p>-Add Brand logo:  Admin -> customize -> Sections -> Add sections -> "Logo list"</p>-->
+			<!--<p>- Go to config: Admin -> customize -> Sections -> Scroll to block "Brand logo" </p>-->
+			<!--<div class="p-l-30">-->
+				<!--<p><img alt="Upload theme" src="assets/images/theme-brandlogo.jpg" /></p>-->
+			<!--</div>-->
+		<!--</section>-->
+		<!--<section id="featureproduct">-->
+			<!--<div class="page-header"><h3>Feature product</h3><hr class="notop"></div>-->
+			<!--<p>-Add Feature product:  Admin -> customize -> Sections -> Add sections -> "Feature product"</p>-->
+			<!--<p>- Goto config: Admin -> customize -> Sections -> Scroll to block "[product name]" </p>-->
+			<!--<div class="p-l-30">-->
+				<!--<p>+) Image size: select one image size</p>-->
+				<!--<p>+) Show quantity selector: enable or disable quantity </p>-->
+				<!--<p>+) Show variant labels:  enable or disable variant labels</p>-->
+				<!--<p>+) Show vendor: enable or disable vendor</p>-->
+				<!--<p>+) Enable image zoom: enable or disable zoom</p>-->
+				<!--<p>+) Show social sharing buttons:  enable or disable social sharing buttons</p>-->
+				<!--<p><img alt="Upload theme" src="assets/images/theme-featureproduct.jpg" /></p>-->
+			<!--</div>-->
+		<!--</section>-->
+		<!--<section id="producttab">-->
+			<!--<h4> Products tabs Homepage</h4>-->
+			<!--<p>-Add Product tabs:  Admin -> customize -> Sections -> Add sections -> "collection product tabs"</p>-->
+			<!--<div>- Goto config: Admin -> Customize Theme -> Home Page -> Scroll to block "Product tabs"</div>-->
+			<!--<div class="p-l-30">-->
+				<!--<p>+) <strong>Active:</strong> You can active block by Select/Unselect <strong>"Enable Product tabs"</strong></p>-->
+				<!--<p>+) <strong>Product tabs Display: </strong>You can choose two type carousel (Bootstrap Carousel, Slick)</p>-->
+				<!--<div class="p-l-30">-->
+					<!--<p>_Bootstrap Carousel: Don't touch. <a href="http://getbootstrap.com/javascript/#carousel" target="_eblank">Demo</a></p>-->
+					<!--<p>_Slick: You can touch. <a href="http://kenwheeler.github.io/slick/" target="_eblank">Demo</a></p>-->
+				<!--</div>-->
+				<!--<p>+) <strong>Limit: </strong>Number product limit of block.</p>-->
+				<!--<p>+) <strong>Items Per Page: </strong>Number product in a tab (page).</p>-->
+				<!--<p>+) <strong>Columns In Tab: </strong>Number columns product</p>-->
+				<!--<p>+) <strong>Interval: </strong>Time to play carousel</p>-->
+				<!--<p>+) <strong>Title Product list: </strong>Title of block product</p>-->
+				<!--<p>+) <strong>Collection Product tabs: </strong>Choose product collections.</p>-->
+			<!--</div>-->
+			<!--<p><img alt="Upload theme" src="assets/images/theme-producttab.jpg" /></p>-->
+			<!--<p><strong>Note: All the other block product tabs on the homepage is similar on.</strong></p>-->
+		<!--</section>-->
+		<section id="blogpost">
+			<h4>Blog sposts</h4>
+			<p>-Add Blog posts:  Admin -> customize -> Sections -> Add sections -> "Blogs post "</p>
+			<div>- Goto config: Admin -> Customize Theme -> Sections -> Scroll to block "Blog posts"</div>
+			<p><img alt="Upload theme" src="assets/images/theme-blogpost.jpg" /></p>
+		</section>
+		<section id="testimonial">
+			<h4>Testimonial and Instagram</h4>
+			<p>-Add Blog posts:  Admin -> customize -> Sections -> Add sections -> "Testimonials instagram"</p>
+			<p>1) Testimonial</p>
+			<div>- Goto config: Admin -> Customize Theme -> Sections -> Scroll to block "Content" -> add content</div>
+			<p><img alt="Upload theme" src="assets/images/theme-testimonials.jpg" /></p>
+			<p>2) Instagram</p>
+			<div>- Goto config: Admin -> Customize Theme -> Sections -> Scroll to block "Content" -> INSTAGRAM PHOTO</div>
+			<p><img alt="Upload theme" src="assets/images/theme-instagram.jpg" /></p>
+		</section>
+		<section id="blogpage">
+			<h4>Blog pages</h4>
+			<div>- Goto config: Admin -> Customize Theme -> Sections -> click to "Blog" -> Sections -> Blog pages</div>
+			<div class="p-l-30">
+				<p>+) <strong>Sidebar Enable</strong>: show sidebar</p>
+				<p>+) <strong>layout sidebar</strong>: show sidebar right or left</p>
+				<p>+) <strong>layout</strong>: show sidebar list or grid</p>
+				<p>+) <strong>Block Html Enable:</strong> enable block html</p>
+				<p>+) <strong>Block Html Title</strong> title of block html</p>
+			</div>
+			<p><img alt="Upload theme" src="assets/images/theme-blogpage.jpg" /></p>
+		</section>
+		<section id="collectionspage">
+			<div class="page-header"><h3>Collection Page</h3><hr class="notop"></div>
+			<div>- You can config Product per page, Product per row and upload collection image default.</div>
+			<div>- Goto config: Admin -> Customize Theme -> Sections -> Enter collection-> click to block "Collection pages" on Sections </div>
+			<div class="p-l-30">
+				<p>+) <strong>Product per page: </strong>Number products in a Page.</p>
+				<p>+) <strong>Product per row: </strong>Number products in a row.</p>
+				<p>+) <strong>Use row for each product line: </strong>The product will still line up when you enter different product images size</p>
+				<p>+) <strong>Collection image default: </strong>Upload collection image default.</p>
+			</div>
+			<p><img alt="Upload theme" src="assets/images/theme-collectionpage.jpg" /></p>
+		</section>
+		<section id="productpage">
+			<div class="page-header"><h3>Product Page</h3><hr class="notop"></div>
+			<div>- Goto config: Admin -> Customize Theme -> Sections -> Enter one product -> click to block "Product pages" on Section </div>
+			<p><img alt="Upload theme" src="assets/images/theme-productpage-1.jpg" /></p>
+			<p><img alt="Upload theme" src="assets/images/theme-productpage-2.jpg" /></p>
+			<div class="p-l-30">
+				<p>+) <strong>Layout Product Detail: </strong>Number products in a Page.</p>
+				<p>+) <strong>Image size: </strong>Number products in a row.</p>
+				<p>+) <strong>Zoom Image: </strong>The product will still line up when you enter different product images size</p>
+				<p>+) <strong>Type Thumb and Type slide Image: </strong>Type Thumb and Type slide Image.</p>
+				<p>+) <strong>Position Thumb Vertical: </strong>Position of Thumb Vertical</p>
+				<p>+) <strong>Add/Remove Thumbnail: </strong>Add or Remove Thumbnail of product</p>
+				<p>+) <strong>Use swatch variant: </strong>Use swatch variant type list or option</p>
+				<p>+) <strong>Show quantity selector: </strong>Show quantity select product</p>
+				<p>+) <strong>Show variant labels: </strong>Upload collection image default.</p>
+				<p>+) <strong>Show vendor: </strong>Show vendor</p>
+				<p>+) <strong>Enable image zoom: </strong>Enable zoom</p>
+				<p>+) <strong>Show social sharing buttons: </strong>Show social sharing buttons</p>
+				<p>+) <strong>Enable Tab in product Detail: </strong>Enable Tab in product Detail</p>
+				<h4>1.More info</h4>
+				<div class="p-l-30">
+					<p>+) show short descrioption: Goto Admin-> product -> input Description product same image below</p>
+					<p><img alt="Upload theme" src="assets/images/theme-productpage-3.jpg" /></p>
+					<p><img alt="Upload theme" src="assets/images/theme-productpage-4.jpg" /></p>
+					<p>+) show Description Tab (more info, Tab1, tab2, tab3, tab4)</p>
+					<p><img alt="Upload theme" src="assets/images/theme-productpage-5.jpg" /></p>
+					<p>+) to display contents of the part "more info", tab1, tab2, tab3, tab4, it is necessary to input contents of the product in the respective order of each tab in  [tab] [/tab]</p>
+					<p>+) For example, when you want to display "Tab1", you must input contents of this part into [tab] [/tab] as the following image:</p>
+					<p><img alt="Upload theme" src="assets/images/theme-productpage-6.jpg" /></p>
+					<p><img alt="Upload theme" src="assets/images/theme-productpage-7.jpg" /></p>
+				</div>
+				<h4>1.Video</h4>
+				<div class="p-l-30">
+					<p>+) to the video, add tags [video] [/ video]. ex: [video]http://www.youtube.com/watch?v=opj24KnzrWo[/video]</p>
+					<p><img alt="Upload theme" src="assets/images/theme-videoproduct.jpg" /></p>
+				</div>
+				<h4>2.PRODUCT RELATED</h4>
+				<div class="p-l-30">
+					<div>- Goto config: Admin -> Customize Theme -> Sections -> Enter one product -> click to block "Product pages" on Section -> scroll to PRODUCT RELATED </div>
+					<div class="p-l-30">
+						<p>+) <strong>Product List Display: </strong>You can choose two type carousel (Bootstrap Carousel, Slick)</p>
+						<div class="p-l-30">
+							<p>_Bootstrap Carousel: Don't touch. <a href="http://getbootstrap.com/javascript/#carousel" target="_eblank">Demo</a></p>
+							<p>_Slick: You can touch. <a href="http://kenwheeler.github.io/slick/" target="_eblank">Demo</a></p>
+						</div>
+						<p>+) <strong>Limit: </strong>Number product limit of block.</p>
+						<p>+) <strong>Items Per Page: </strong>Number product in a tab (page).</p>
+						<p>+) <strong>Columns In Tab: </strong>Number columns product</p>
+						<p>+) <strong>Interval: </strong>Time to play carousel</p>
+						<p>+) <strong>Slider To Scroll: </strong> of slides to scroll</p>
+						<p>+) <strong>Title Product list: </strong>Title of block product</p>
+						<p>+) <strong>Collection Product List: </strong>Choose product collections.</p>
+						<p><img alt="Upload theme" src="assets/images/theme-productpage-8.jpg" /></p>
+					</div>
+				</div>
+				<div  class="p-l-30">
+					<h4>3.Sidebar</h4>
+					<p>+) Position Sidebar (need enable "Enable Sidebar Product detail" in sidebar )</p>
+					<p><img alt="Upload theme" src="assets/images/theme-productpage-9.jpg" /></p>
+				</div>
+			</div>
+		</section>
+		<section id="footer">
+			<div class="page-header"><h3>Footer</h3><hr class="notop"></div>
+			<div>- Goto config: Admin -> Customize  theme -> Section -> Scroll to "Footer" </div>
+			<div class="p-l-30">
+				<h4>1. SELECT FOOTER</h4>
+				<div class="p-l-30">
+				<p>+) <strong>Footer Enable: </strong> enable or disable Footer</p>
+				<p>+) <strong>Layout footer: </strong> change layout footer</p>
+				</div>
+				<h4>2. About footer</h4>
+				<div class="p-l-30">
+					<p>+) <strong>Footer Enable: </strong> enable or disable Footer</p>
+					<p>+) <strong>Layout footer: </strong> change layout footer</p>
+					<p><img alt="Upload theme" src="assets/images/theme-aboutfooter.jpg" /></p>
+				</div>
+				<h4>3. Block link footer</h4>
+					<div>- Goto: Admin -> Customize Theme -> Sections -> Footer -> Scroll to block "Block Links Footer"</div>
+					<div class="p-l-30">
+						<p>+) <strong>Active:</strong> You can active Block Item by Select/Unselect <strong>"Show quick links"</strong></p>
+						<p>+) <strong>Quick links link title: </strong>Title for Block Item</p>
+						<p>+) <strong>Quick links link list: </strong>Choose a link list for Block Item. (Add new a Link list: Goto-> Admin -> Navigation -> Add new a link list)</p>
+						<p><img alt="Upload theme" src="assets/images/theme-linkfooter.jpg" /></p>
+					</div>
+				 <section id="newletter">
+					<h4>Newletter</h4>
+					<p>-Add Newletter:  Admin -> customize -> footer -> "Newletter"</p>
+					<div>- Goto config: Admin -> Customize Theme -> footer -> Scroll to block "Section Newletter"</div>
+					<p><img alt="Upload theme" src="assets/images/theme-newletter.jpg" /></p>
+				</section>
+
+				<!--<h4>4. Block twitter</h4>-->
+				<!--<div>- Goto: Admin -> Customize Theme -> Sections -> Footer -> Scroll to block "Block twitter"</div>-->
+				<!--<div class="p-l-30">-->
+					<!--<p>+) <strong>Active:</strong> You can active Block Item by Select/Unselect <strong>"Enable"</strong></p>-->
+					<!--<p>+)<strong>Twitter block: </strong>Title of block</p>-->
+					<!--<p>+) <strong>Twitter IDs: </strong>Id of account (ex: 466140917783465984)</p>-->
+					<!--<p>+) <strong>User: </strong> User twitter (ex: apollotheme)</p>-->
+					<!--<p><img alt="Upload theme" src="assets/images/theme-twitter.jpg" /></p>-->
+				<!--</div>-->
+				<!--<h4>4. Block facebook</h4>-->
+				<!--<div>- Goto: Admin -> Customize Theme -> Sections -> Footer -> Scroll to block "Block facebook</div>-->
+				<!--<div class="p-l-30">-->
+					<!--<p>+) <strong>Active:</strong> You can active Block Item by Select/Unselect <strong>"Enable"</strong></p>-->
+					<!--<p>+) <strong>Facebook url: </strong>link url facebook (ex: https://www.facebook.com/apollotheme/)</p>-->
+					<!--<p>+) Show header</p>-->
+					<!--<p>+) Fit the width of container</p>-->
+					<!--<p>+) Show cover image</p>-->
+					<!--<p>+) Show list friend</p>-->
+					<!--<p><img alt="Upload theme" src="assets/images/theme-facbook.jpg" /></p>-->
+				<!--</div>-->
+				<!--<h4>4. Block Pinterest</h4>-->
+				<!--<div>- Goto: Admin -> Customize Theme -> Sections -> Footer -> Scroll to block "Block Pinterest"</div>-->
+				<!--<div class="p-l-30">-->
+					<!--<p>+) <strong>Active:</strong> You can active Block Item by Select/Unselect <strong>"Enable"</strong></p>-->
+					<!--<p>+) <strong>Pinterest block: </strong>Title for Block</p>-->
+					<!--<p>+) <strong>Pinterest url:  </strong>link url Pinterest (ex: https://www.pinterest.com/apollotheme/prestashop-themes/)</p>-->
+					<!--<p><img alt="Upload theme" src="assets/images/theme-linkfooter.jpg" /></p>-->
+				<!--</div>-->
+			</div>
+		</section>
+	</div>
+</body>
+</html>

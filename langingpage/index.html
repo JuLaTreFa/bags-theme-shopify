@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="shopifyTheme line responsive shopify theme">
+	<meta name="keywords" content="shopify, shopify theme, responsive shopify theme">
+	<meta name="author" content="leotheme">
+	<title>Apollo pi-bags - Responsive Shopify Theme</title>
+	<link href="./access/css" rel="stylesheet" type="text/css">
+	<link rel="stylesheet" type="text/css" href="./access/bootstrap.css" media="all">
+	<link rel="stylesheet" type="text/css" href="./access/style.css" media="all">
+	<link rel="stylesheet" type="text/css" href="./access/font-awesome.min.css" media="all">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/simple-line-icons/2.4.1/css/simple-line-icons.css">
+	<script src="./access/jquery-1.11.1.min.js" type="text/javascript"></script>
+	<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+	<link href="https://fonts.googleapis.com/css?family=Playfair+Display:300,400,500,600,700,900" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,900" rel="stylesheet">
+
+	<!--[if lt IE 9]>
+	<script src="css/respond.min.js"></script>
+	<script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
+	<![endif]-->
+	<script>
+	$(document).ready(function() {
+		$(".button").click(function() {
+			$('html,body').animate({
+				scrollTop: $(".content-container").offset().top},
+				500);
+		});
+		$(window).scroll(function () {
+			if ( $(this).scrollTop() > 100 && !$('.header-menu').hasClass('fixed') ) {
+				$('.header-menu').addClass('fixed');
+				$('.header-menu').slideDown();
+			} else if ( $(this).scrollTop() <= 100 ) {
+				$('.header-menu').removeClass('fixed');
+				$( ".header-menu" ).slideDown(1000);
+			}
+		});
+	});
+	</script>
+</head>
+<body>
+	<header id="home" class="header container-fluid">
+		<div class="header-content">
+			<div class="header-menu">
+			<div class="logo col-lg-2 col-md-2">
+				<img src="./images/logo.png" alt="logo" />
+			</div>
+			<div class="menu col-lg-8 col-md-8">
+				<ul class="nav nav-pills">
+					<li  role="presentation"><a href="#home">Home</a></li>
+					<li role="presentation"><a href="#feature" >module</a></li>
+					<li role="presentation"><a href="#demo">demo</a></li>
+					<li role="presentation"><a href="#support">support</a></li>
+					<li role="presentation"><a href="#lovetheme"> lovetheme </a></li>
+				</ul>
+			</div>
+			<div class="logo col-lg-2 col-md-2">
+				<img src="./images/purchare.jpg" alt="purchare.jpg" />
+			</div>
+			</div>
+			<div class="top-colunm">
+				<img src="./images/bg-header.jpg" class="img-responsive" alt="header bg" />
+			</div>
+			<div class="header-des">
+				<p><b>Pi</b> Store comes with smart responsive design ,It is a perfect  <b>Shopify Theme</b> for Interior, Watches, Eyewear, Accessories, especially Fashion . It is built with intuitive the best <b>Shopify Framework</b> that you are easily customize your store and install theme in minutes.</p>
+			</div>
+		</div>
+	</header>
+	<section id="feature" class="feature">
+		<div class="image-feature">
+			<img src='images/image-1.png'>
+		</div>
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-2 col-md-2"><h2>Powerful Features</h2></div>
+				<div class="col-lg-4 col-md-4 col-lg-offset-1 col-md-offset-1">
+					<div class="items-1">
+						<div class="block-left icon-item"><i class="icon-equalizer icons"></i></div>
+						<div class="block-right">
+							<h3>One Click Installation</h3>
+							<p>The 1 click feauture help demo content, theme settings, etc to get your site ready, exactly the same as  our demo. </p>
+						</div>
+					</div>
+					<div class="items-2">
+						<div class="block-left icon-item"><i class="icon-globe icons"></i></div>
+						<div class="block-right">
+							<h3>Multi language App</h3>
+							<p>Translating your site into other languages quickly and precisely.</p>
+						</div>
+					</div>
+					<div class="items-3">
+						<div class="block-left icon-item"><i class="icon-screen-desktop icons"></i></div>
+						<div class="block-right">
+							<h3>Fully responsive Theme</h3>
+							<p>Translating your site into other languages quickly and precisely.</p>
+						</div>
+					</div>
+				</div>
+				<div class="col-lg-4 col-md-4 col-lg-offset-1 col-md-offset-1">
+					<div class="items-4">
+						<div class="block-left icon-item"><i class="icon-energy icons"></i></div>
+						<div class="block-right">
+							<h3>Latest Technologies</h3>
+							<p>This theme is built with new web technologies to make the theme powerful and easy to
+								customize: HTML5, SASS, CSS3.</p>
+						</div>
+					</div>
+					<div class="items-5">
+						<div class="block-left icon-item"><i class="icon-reload icons"></i></div>
+						<div class="block-right">
+							<h3>Multi currency App</h3>
+							<p>Translating your site into other languages quickly and precisely.</p>
+						</div>
+					</div>
+					<div class="items-6">
+						<div class="block-left icon-item"><i class="icon-plus icons"></i></div>
+						<div class="block-right">
+							<h3>Much More</h3>
+							There are many great features from Pi. Don't hesitate to check it out. You can find
+							everything you need.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section id="demo" class="content-container">
+		<div class="content-image"><img src='images/imgae-2.png'></div>
+		<div class="container">
+			<div class="headding-top">
+			<h2 class="title">Select Demo</h2>
+			<p class="des">9 Unique Layouts</p>
+		</div>
+			<div class="row content">
+				<div class="col-md-4 col-sm-12 col-xs-12 demo">
+					<a href="http://pi-bags.myshopify.com/?preview_theme_id=" class="default link" target="_blank">
+						<span class="image-bg">
+							<span class="image-shop-scroll" style="background-image: url('images/demo-1.jpg');"></span>
+							<span class="glare"></span>
+						</span>
+					</a>
+					<h2 class="text-heading">
+						<a href="http://pi-bags.myshopify.com/?preview_theme_id=" class="default link" target="_blank">Home page <span style="color: #f95b52">01</span></a>
+					</h2>
+
+				</div>
+				<div class="col-md-4 col-sm-12 col-xs-12 demo">
+					<a href="http://pi-bags.myshopify.com/?preview_theme_id=176704593" class="default link" target="_blank">
+						<span class="image-bg">
+							<span class="image-shop-scroll" style="background-image: url('images/demo-2.jpg');"></span>
+							<span class="glare"></span>
+						</span>
+					</a>
+					<h2 class="text-heading">
+						<a href="http://pi-bags.myshopify.com/?preview_theme_id=176704593" class="default link" target="_blank">Home page <span style="color: #f95b52">02</span></a>
+					</h2>
+				</div>
+				<div class="col-md-4 col-sm-12 col-xs-12 demo">
+					<a href="http://pi-bags.myshopify.com/?preview_theme_id=176810705" class="default link" target="_blank">
+						<span class="image-bg">
+							<span class="image-shop-scroll" style="background-image: url('images/demo-3.jpg');"></span>
+							<span class="glare"></span>
+						</span>
+					</a>
+					<h2 class="text-heading">
+						<a href="http://pi-bags.myshopify.com/?preview_theme_id=176810705" class="default link" target="_blank">Home page <span style="color: #f95b52">03</span></a>
+					</h2>
+				</div>
+				<div class="col-md-4 col-sm-12 col-xs-12 demo">
+					<a href="http://pi-bags.myshopify.com/?preview_theme_id=176888465" class="default link" target="_blank">
+						<span class="image-bg">
+							<span class="image-shop-scroll" style="background-image: url('images/demo-4.jpg');"></span>
+							<span class="glare"></span>
+						</span>
+					</a>
+					<h2 class="text-heading">
+						<a href="http://pi-bags.myshopify.com/?preview_theme_id=176888465" class="default link" target="_blank">Home page <span style="color: #f95b52">04</span></a>
+					</h2>
+				</div>
+				<div class="col-md-4 col-sm-12 col-xs-12 demo">
+					<a href="http://pi-bags.myshopify.com/?preview_theme_id=177035665" class="default link" target="_blank">
+						<span class="image-bg">
+							<span class="image-shop-scroll" style="background-image: url('images/demo-5.jpg');"></span>
+							<span class="glare"></span>
+						</span>
+					</a>
+					<h2 class="text-heading">
+						<a href="http://pi-bags.myshopify.com/?preview_theme_id=177035665" class="default link" target="_blank">Home page <span style="color: #f95b52">05</span></a>
+					</h2>
+				</div>
+				<div class="col-md-4 col-sm-12 col-xs-12 demo">
+					<a href="http://pi-bags.myshopify.com/?preview_theme_id=177239057" class="default link" target="_blank">
+						<span class="image-bg">
+							<span class="image-shop-scroll" style="background-image: url('images/demo-6.jpg');"></span>
+							<span class="glare"></span>
+						</span>
+					</a>
+					<h2 class="text-heading">
+						<a href="http://pi-bags.myshopify.com/?preview_theme_id=177239057" class="default link" target="_blank">Home page <span style="color: #f95b52">06</span></a>
+					</h2>
+				</div>
+				<div class="col-md-4 col-sm-12 col-xs-12 demo">
+					<a href="http://pi-bags.myshopify.com/?preview_theme_id=177367057" class="default link" target="_blank">
+						<span class="image-bg">
+							<span class="image-shop-scroll" style="background-image: url('images/demo-7.jpg');"></span>
+							<span class="glare"></span>
+						</span>
+					</a>
+					<h2 class="text-heading">
+						<a href="http://pi-bags.myshopify.com/?preview_theme_id=177367057" class="default link" target="_blank">Home page <span style="color: #f95b52">07</span></a>
+					</h2>
+				</div>
+				<div class="col-md-4 col-sm-12 col-xs-12 demo">
+					<a href="http://pi-bags.myshopify.com/?preview_theme_id=177450513" class="default link" target="_blank">
+						<span class="image-bg">
+							<span class="image-shop-scroll" style="background-image: url('images/demo-8.jpg');"></span>
+							<span class="glare"></span>
+						</span>
+					</a>
+					<h2 class="text-heading">
+						<a href="http://pi-bags.myshopify.com/?preview_theme_id=177450513" class="default link" target="_blank">Home page <span style="color: #f95b52">08</span></a>
+					</h2>
+				</div>
+				<div class="col-md-4 col-sm-12 col-xs-12 demo">
+					<a href="http://pi-bags.myshopify.com/?preview_theme_id=177450641" class="default link" target="_blank">
+						<span class="image-bg">
+							<span class="image-shop-scroll" style="background-image: url('images/demo-9.jpg');"></span>
+							<span class="glare"></span>
+						</span>
+					</a>
+					<h2 class="text-heading">
+						<a href="http://pi-bags.myshopify.com/?preview_theme_id=177450641" class="default link" target="_blank">Home page <span style="color: #f95b52">09</span></a>
+					</h2>
+				</div>
+			</div>
+
+			<div class="headding-top">
+				<h2 class="title">Other Page</h2>
+				<p class="des">A collection of practical and carefully crafted pages helps get your website up as quickly as possible.</p>
+			</div>
+			<div class="row content">
+				<div class="col-md-4 col-sm-12 col-xs-12 demo">
+					<a href="https://pi-bags.myshopify.com/collections/product-bags/?preview_theme_id=" class="default link" target="_blank">
+						<span class="image-bg">
+							<span class="image-shop-scroll" style="background-image: url('images/demo-10.jpg');"></span>
+							<span class="glare"></span>
+						</span>
+					</a>
+					<h2 class="text-heading">
+						<a href="https://pi-bags.myshopify.com/collections/product-bags/?preview_theme_id=" class="default link" target="_blank">Collection Grid</a>
+					</h2>
+
+				</div>
+				<div class="col-md-4 col-sm-12 col-xs-12 demo">
+					<a href="https://pi-bags.myshopify.com/collections/dawson-1/?preview_theme_id=" class="default link" target="_blank">
+						<span class="image-bg">
+							<span class="image-shop-scroll" style="background-image: url('images/demo-11.jpg');"></span>
+							<span class="glare"></span>
+						</span>
+					</a>
+					<h2 class="text-heading">
+						<a href="https://pi-bags.myshopify.com/collections/dawson-1/?preview_theme_id="  class="default link" target="_blank">collection list</a>
+					</h2>
+				</div>
+				<div class="col-md-4 col-sm-12 col-xs-12 demo">
+					<a href="https://pi-bags.myshopify.com/products/brigitte-bordeux/?preview_theme_id=177035665" class="default link" target="_blank">
+						<span class="image-bg">
+							<span class="image-shop-scroll" style="background-image: url('images/demo-12.jpg');"></span>
+							<span class="glare"></span>
+						</span>
+					</a>
+					<h2 class="text-heading">
+						<a href="https://pi-bags.myshopify.com/products/brigitte-bordeux/?preview_theme_id=177035665" class="default link" target="_blank">detail <span style="color: #f95b52;">v1</span></a>
+					</h2>
+				</div>
+				<div class="col-md-4 col-sm-12 col-xs-12 demo">
+					<a href="https://pi-bags.myshopify.com/products/brigitte-bordeux/?preview_theme_id=" class="default link" target="_blank">
+						<span class="image-bg">
+							<span class="image-shop-scroll" style="background-image: url('images/demo-13.jpg');"></span>
+							<span class="glare"></span>
+						</span>
+					</a>
+					<h2 class="text-heading">
+						<a href="https://pi-bags.myshopify.com/products/brigitte-bordeux/?preview_theme_id=" class="default link" target="_blank">detail <span style="color: #f95b52;">v2</span></a>
+					</h2>
+				</div>
+				<div class="col-md-4 col-sm-12 col-xs-12 demo">
+					<a href="https://pi-bags.myshopify.com/products/brigitte-bordeux/?preview_theme_id=177367057" class="default link" target="_blank">
+						<span class="image-bg">
+							<span class="image-shop-scroll" style="background-image: url('images/demo-14.jpg');"></span>
+							<span class="glare"></span>
+						</span>
+					</a>
+					<h2 class="text-heading">
+						<a href="https://pi-bags.myshopify.com/products/brigitte-bordeux/?preview_theme_id=177367057" class="default link" target="_blank">detail <span style="color: #f95b52;">v3</span></a>
+					</h2>
+				</div>
+				<div class="col-md-4 col-sm-12 col-xs-12 demo">
+					<a href="https://pi-bags.myshopify.com/blogs/news" class="default link" target="_blank">
+						<span class="image-bg">
+							<span class="image-shop-scroll" style="background-image: url('images/demo-15.jpg');"></span>
+							<span class="glare"></span>
+						</span>
+					</a>
+					<h2 class="text-heading">
+						<a href="https://pi-bags.myshopify.com/blogs/news" class="default link" target="_blank">list blog</a>
+					</h2>
+				</div>
+				<div class="col-md-4 col-sm-12 col-xs-12 demo">
+					<a href="https://pi-bags.myshopify.com/blogs/news/lorem-ipsum-is-simply-dummy-2/?preview_theme_id=176704593" class="default link" target="_blank">
+						<span class="image-bg">
+							<span class="image-shop-scroll" style="background-image: url('images/demo-16.jpg');"></span>
+							<span class="glare"></span>
+						</span>
+					</a>
+					<h2 class="text-heading">
+						<a href="https://pi-bags.myshopify.com/blogs/news/lorem-ipsum-is-simply-dummy-2/?preview_theme_id=176704593" class="default link" target="_blank">detail blog</a>
+					</h2>
+				</div>
+				<div class="col-md-4 col-sm-12 col-xs-12 demo">
+					<a href="https://pi-bags.myshopify.com/pages/contact" class="default link" target="_blank">
+						<span class="image-bg">
+							<span class="image-shop-scroll" style="background-image: url('images/demo-17.jpg');"></span>
+							<span class="glare"></span>
+						</span>
+					</a>
+					<h2 class="text-heading">
+						<a href="https://pi-bags.myshopify.com/pages/contact" class="default link" target="_blank">Contact</a>
+					</h2>
+				</div>
+				<div class="col-md-4 col-sm-12 col-xs-12 demo">
+					<a href="https://pi-bags.myshopify.com/pages/about-us" class="default link" target="_blank">
+						<span class="image-bg">
+							<span class="image-shop-scroll" style="background-image: url('images/demo-18.jpg');"></span>
+							<span class="glare"></span>
+						</span>
+					</a>
+					<h2 class="text-heading">
+						<a href="https://pi-bags.myshopify.com/pages/about-us" class="default link" target="_blank">About</a>
+					</h2>
+				</div>
+				<div class="col-md-12 col-sm-12 col-xs-12 demo">
+					<a href="https://pi-bags.myshopify.com/y" class="default link" target="_blank">
+						<span class="image-bg">
+							<span class="image-shop-scroll" style="background-image: url('images/demo-19.jpg');"></span>
+							<span class="glare"></span>
+						</span>
+					</a>
+					<h2 class="text-heading">
+						<a href="https://pi-bags.myshopify.com/y" class="default link" target="_blank">404</a>
+					</h2>
+				</div>
+			</div>
+		</div>
+	</section>
+	<section id="support" class="content-container">
+		<div class="awesome-feature">
+			<img class="img-responsive" src='images/key.jpg'>
+		</div>
+		<div class="block-bottom">
+			<div class="container">
+				<div class="row">
+					<h2>What client's say</h2>
+					<div class="col-lg-6 col-md-6">
+						<div id="myCarousel" class="carousel slide" data-ride="carousel">
+							<!-- Indicators -->
+							<ol class="carousel-indicators">
+								<li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+								<li data-target="#myCarousel" data-slide-to="1"></li>
+								<li data-target="#myCarousel" data-slide-to="2"></li>
+							</ol>
+
+							<!-- Wrapper for slides -->
+							<div class="carousel-inner" role="listbox">
+								<div class="item active">
+									<div><b>Verde</b>   <span>for Code Quality</span></div>
+									<i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i>
+									<p>This is an excellent template with great control on the styling. Very good documentation and the support is excellent! Very helpful and quick to respond. As a Shopify novice I have found using this template a breeze and would highly recommend it. Thank you!</p>
+								</div>
+
+								<div class="item">
+									<div><b>Verde</b>   <span>for Code Quality</span></div>
+									<i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i>
+									<p>This is an excellent template with great control on the styling. Very good documentation and the support is excellent! Very helpful and quick to respond. As a Shopify novice I have found using this template a breeze and would highly recommend it. Thank you!</p>
+
+								</div>
+
+								<div class="item">
+									<div><b>Verde</b>   <span>for Code Quality</span></div>
+									<i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i><i class="fa fa-star" aria-hidden="true"></i>
+									<p>This is an excellent template with great control on the styling. Very good documentation and the support is excellent! Very helpful and quick to respond. As a Shopify novice I have found using this template a breeze and would highly recommend it. Thank you!</p>
+
+								</div>
+							</div>
+
+							<!--&lt;!&ndash; Left and right controls &ndash;&gt;-->
+							<!--<a class="left carousel-control" href="#myCarousel" role="button" data-slide="prev">-->
+							<!--<span class="glyphicon glyphicon-chevron-left" aria-hidden="true"></span>-->
+							<!--<span class="sr-only">Previous</span>-->
+							<!--</a>-->
+							<!--<a class="right carousel-control" href="#myCarousel" role="button" data-slide="next">-->
+							<!--<span class="glyphicon glyphicon-chevron-right" aria-hidden="true"></span>-->
+							<!--<span class="sr-only">Next</span>-->
+							<!--</a>-->
+						</div>
+					</div>
+					<div class="col-lg-6 col-md-6">
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<div id="lovetheme" class="footer-link">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12 col-sm-12 col-xs-12 text-center">
+					<div class="col-md-6">
+						<h2 class="text-footer">Enough Reason for purchasing <span>pi?</span></h2>
+					</div>
+					<div class="col-md-6">
+						<p style="margin-bottom: 0;"><button type="submit" name="submit" id="submit" class="btn-outline">purchase now</button></p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+</html>
